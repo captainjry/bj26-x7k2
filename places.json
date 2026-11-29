@@ -92,7 +92,7 @@
     "address_en": "Qianmen Street, Dongcheng, Beijing",
     "city_zh": "北京",
     "match": ["Qienmen", "Qianmen"],
-    "note_en": "At 16:30 take a remote queue number for Peking Chamber: WeChat mini-program 'Siji Minfu' → take a queue number (pai dui qu hao).",
+    "note_en": "Peking Chamber's WeChat queue needs a Chinese phone number, so take a paper queue number at the restaurant in person: walk there from Tiananmen ~16:00 (11 Nanchizi St), then Qianmen, back by 19:00.",
     "photo": {"file": "img/qianmen-street.webp", "w": 1200, "h": 800, "title": "File:201902 Qianmen Street in snow.jpg", "author": "Zheng sun", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:201902_Qianmen_Street_in_snow.jpg"}
   },
   "peking-chamber": {
@@ -102,7 +102,7 @@
     "address_en": "11 Nanchizi St, Dongcheng, Beijing",
     "city_zh": "北京",
     "match": ["Peking Chamber"],
-    "note_en": "= Siji Minfu, Forbidden City branch, 11 Nanchizi St (Tiananmen East, L1). 10:30-21:30. Walk-in wait 1-3 hr, use the remote queue.",
+    "note_en": "= Siji Minfu, Forbidden City branch, 11 Nanchizi St (Tiananmen East, L1). 10:30-21:30. Walk-in wait 1-3 hr: take a paper queue number in person ~16:00 (the WeChat queue needs a Chinese phone number).",
     "photo": {"file": "img/peking-chamber.webp", "w": 1200, "h": 800, "standin": "Peking duck, the dish", "title": "File:Sliced Peking Duck with traditional condiments.jpg", "author": "Daifawei", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Sliced_Peking_Duck_with_traditional_condiments.jpg"}
   },
   "jindingxuan": {
@@ -178,7 +178,7 @@
     "address_en": "69 Fangzhuanchang Hutong, Dongcheng, Beijing",
     "city_zh": "北京",
     "match": ["Lunch near Forbidden City"],
-    "note_en": "Her pick: Fangzhuanchang No. 69 zhajiang noodles (Michelin Bib, 10-15 min taxi, queue; this is the driver card) / Chengdu Zhujingban Sichuan (5-8 min walk from north gate) / Heyan Roubing Beijing meat pie (east gate).",
+    "note_en": "Her pick: Fangzhuanchang No. 69 zhajiang noodles (Michelin Bib, 10-15 min taxi, queue; this is the driver card). BACKUP if the Forbidden City runs late: Chengdu Zhujingban Sichuan, 5-8 min walk from the north gate, and be in a taxi by 12:30 so the Summer Palace still gets ~3 hr. Also Heyan Roubing Beijing meat pie (east gate).",
     "photo": {"file": "img/fangzhuanchang-69.webp", "w": 1200, "h": 800, "title": "File:Zhajiangmian before stirring at Fangzhuanchang (20210115130756).jpg", "author": "N509FZ", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Zhajiangmian_before_stirring_at_Fangzhuanchang_(20210115130756).jpg"}
   },
   "summer-palace": {

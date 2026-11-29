@@ -506,17 +506,17 @@
         },
         {
           "time": "11:00",
-          "text": "Feidachu (Salitun)",
-          "tag": "food",
-          "place": "feidachu",
-          "note": "Sanlitun Taikoo Li. Lunch from 11:00, queue numbers from ~10:30. Walk-in, long queues."
-        },
-        {
-          "time": "14:00",
           "text": "16 MM Cafe\n- Cafe ปลาคาร์ฟ",
           "tag": "cafe",
           "place": "16mm-cafe",
           "note": "57 Nanluoguxiang. 10:00-02:00. Goldfish under a glass floor."
+        },
+        {
+          "time": "12:00",
+          "text": "Feidachu (Salitun)",
+          "tag": "food",
+          "place": "feidachu",
+          "note": "Sanlitun Taikoo Li. Lunch from 11:00, queue numbers from ~10:30. Walk-in, long queues."
         },
         {
           "time": "15:00",
@@ -530,14 +530,14 @@
           "text": "Qienmen  street",
           "tag": "free",
           "place": "qianmen-street",
-          "note": "At 16:30 take a remote queue number for Peking Chamber: WeChat mini-program 'Siji Minfu' → take a queue number (pai dui qu hao)."
+          "note": "Peking Chamber's WeChat queue needs a Chinese phone number, so take a paper queue number at the restaurant in person: walk there from Tiananmen ~16:00 (11 Nanchizi St), then Qianmen, back by 19:00."
         },
         {
           "time": "19:00",
           "text": "Peking Chamber",
           "tag": "food",
           "place": "peking-chamber",
-          "note": "= Siji Minfu, Forbidden City branch, 11 Nanchizi St (Tiananmen East, L1). 10:30-21:30. Walk-in wait 1-3 hr, use the remote queue."
+          "note": "= Siji Minfu, Forbidden City branch, 11 Nanchizi St (Tiananmen East, L1). 10:30-21:30. Walk-in wait 1-3 hr: take a paper queue number in person ~16:00 (the WeChat queue needs a Chinese phone number)."
         }
       ],
       "cover": {
@@ -594,14 +594,14 @@
           "text": "Train -> Chongli\n(~08:30 Qinghe)",
           "tag": "travel",
           "place": "qinghe-station",
-          "note": "07:30 check out, leave big luggage at hotel. Taxi to Qinghe ~45 min. Train ~1 hr. Book on 12306 / Trip.com."
+          "note": "06:45 check out and leave (check Amap traffic first: Wednesday rush-hour taxi to Qinghe is 50-70 min). Be at the station 30-45 min early: foreigners use the manual passport gate. Leave big luggage at hotel. Train ~1 hr. Book on 12306 / Trip.com."
         },
         {
-          "time": "09:00",
+          "time": "10:00",
           "text": "Arrive resort\n+ rent gear",
           "tag": "travel",
           "place": "thaiwoo-nanshanli",
-          "note": "Resort shuttle from the station. Check in, rental fitting."
+          "note": "Train arrives ~09:30, resort ~10:30. Resort shuttle from the station. Check in, rental fitting."
         },
         {
           "time": "11:00",
@@ -655,14 +655,14 @@
           "time": "11:00",
           "text": "Ski Day",
           "tag": "book",
-          "note": "Return gear and change by ~17:30."
+          "note": "Return gear and change ~1.5 hr before the train (shuttle to the station)."
         },
         {
           "time": "18:00",
-          "text": "Train -> Beijing\n(~18:30) -> hotel",
+          "text": "Train -> Beijing\n(latest train) -> hotel",
           "tag": "travel",
           "place": "crystal-orange",
-          "note": "Arrive Qinghe ~19:45. Taxi to Sanlitun hotel ~40 min, check back in."
+          "note": "Book the day's latest Taizicheng -> Qinghe train for the most ski time. Arrive Qinghe ~1 hr 15 later, taxi to Sanlitun hotel ~40 min, check back in. ShuiGuo is 24h, so a late train still works."
         },
         {
           "time": "21:00",
@@ -755,7 +755,7 @@
           "text": "Lunch near\nForbidden City",
           "tag": "food",
           "place": "fangzhuanchang-69",
-          "note": "Her pick: Fangzhuanchang No. 69 zhajiang noodles (Michelin Bib, 10-15 min taxi, queue; this is the driver card) / Chengdu Zhujingban Sichuan (5-8 min walk from north gate) / Heyan Roubing Beijing meat pie (east gate)."
+          "note": "Her pick: Fangzhuanchang No. 69 zhajiang noodles (Michelin Bib, 10-15 min taxi, queue; this is the driver card). BACKUP if the Forbidden City runs late: Chengdu Zhujingban Sichuan, 5-8 min walk from the north gate, and be in a taxi by 12:30 so the Summer Palace still gets ~3 hr. Also Heyan Roubing Beijing meat pie (east gate)."
         },
         {
           "time": "13:00",
