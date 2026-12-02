@@ -523,21 +523,21 @@
           "text": "Tian an men",
           "tag": "book",
           "place": "tiananmen-square",
-          "note": "Square needs a WeChat mini-program booking (1-7 days ahead), ID type Passport, bring originals. Forbidden City is closed Mondays, so it can't cover entry today."
+          "note": "BOOKED (WeChat): Tiananmen Square, Mon 7 Dec, slot 14:49-20:30, checkpoint 03 (square east side, north road). Bring both original passports. Taxi to Nanchizi St first and take the Peking Chamber paper queue number (~15:00), then cross under Chang'an Ave to checkpoint 03. Security ~20-40 min. Flag lowering ~16:50 at the north end. Forbidden City is closed Mondays."
         },
         {
           "time": "16:00",
           "text": "Qienmen  street",
           "tag": "free",
           "place": "qianmen-street",
-          "note": "Peking Chamber's WeChat queue needs a Chinese phone number, so take a paper queue number at the restaurant in person: walk there from Tiananmen ~16:00 (11 Nanchizi St), then Qianmen, back by 19:00."
+          "note": "After the flag lowering (~16:50), walk south through the square to Qianmen. Back to Peking Chamber (11 Nanchizi St) for dinner: short taxi or ~25 min walk."
         },
         {
           "time": "19:00",
           "text": "Peking Chamber",
           "tag": "food",
           "place": "peking-chamber",
-          "note": "= Siji Minfu, Forbidden City branch, 11 Nanchizi St (Tiananmen East, L1). 10:30-21:30. Walk-in wait 1-3 hr: take a paper queue number in person ~16:00 (the WeChat queue needs a Chinese phone number)."
+          "note": "= Siji Minfu, Forbidden City branch, 11 Nanchizi St (Tiananmen East, L1). 10:30-21:30. Walk-in wait 1-3 hr: take a paper queue number in person ~15:00, before entering Tiananmen Square (the WeChat queue needs a Chinese phone number)."
         }
       ],
       "cover": {
