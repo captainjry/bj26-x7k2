@@ -108,3 +108,10 @@ export function watchList(day, places, sunset) {
   if (sun) out.push({ kind: 'sunset', text: `Sunset ${sun.sunset}` });
   return out;
 }
+
+// Booking badge: booked wins; the needs-booking tag without a booking means still to book; anything else none.
+export function bookingBadge(item) {
+  if (item.booked) return 'booked';
+  if (item.tag === 'book') return 'to-book';
+  return null;
+}

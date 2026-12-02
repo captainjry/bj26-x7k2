@@ -1,6 +1,6 @@
 // Run: node site/test_logic.mjs
 import assert from 'node:assert/strict';
-import { localNow, todayState, parseTime, nowAndNext, hotelTonight, mapUrl, nextStopPlace, checklistVisible, watchList } from './logic.js';
+import { localNow, todayState, parseTime, nowAndNext, hotelTonight, mapUrl, nextStopPlace, checklistVisible, watchList, bookingBadge } from './logic.js';
 
 const days = ['07', '08', '09', '10', '11', '12', '13', '14'].map((d) => ({ date: `2026-12-${d}` }));
 
@@ -65,5 +65,11 @@ assert.deepEqual(watchList(ski, {}, sunset).map((x) => x.text), ['Passports', 'S
 // last entry, named by its place
 const fc = { date: '2026-12-13', label: 'Day 7 - Beijing', items: [{ text: 'FC', place: 'fc', note: 'Opens 08:30, last entry 15:30, closed Mondays.' }] };
 assert.deepEqual(watchList(fc, { fc: { name: 'Forbidden City' } }, sunset).map((x) => x.text), ['Last entry 15:30 · Forbidden City']);
+
+assert.equal(bookingBadge({ tag: 'book', booked: true }), 'booked');
+assert.equal(bookingBadge({ tag: 'food', booked: true }), 'booked');
+assert.equal(bookingBadge({ tag: 'book' }), 'to-book');
+assert.equal(bookingBadge({ tag: 'food' }), null);
+assert.equal(bookingBadge({}), null);
 
 console.log('test_logic: all passed');

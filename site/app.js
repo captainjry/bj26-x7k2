@@ -1,4 +1,4 @@
-import { localNow, todayState, nowAndNext, hotelTonight, mapUrl, nextStopPlace, checklistVisible, watchList } from './logic.js';
+import { localNow, todayState, nowAndNext, hotelTonight, mapUrl, nextStopPlace, checklistVisible, watchList, bookingBadge } from './logic.js';
 
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
@@ -72,13 +72,15 @@ function itemHtml(item, i, items) {
   const photo = samePlaceAsPrevious ? null : T.places[item.place]?.photo;
   const tag = T.tags[item.tag];
   const tagHtml = tag ? `<span class="tag" style="--tag:${esc(tag.color)}"><i></i>${esc(tag.label)}</span>` : '';
+  const badge = bookingBadge(item);
+  const bookHtml = badge ? `<span class="book ${badge}">${badge === 'booked' ? '✓ Booked' : 'To book'}</span>` : '';
   const note = item.note ? `<details><summary>Note</summary><p>${esc(item.note)}</p></details>` : '';
   return `<li class="item" data-i="${i}">
     <div class="time">${esc(item.time)}</div>
     <div class="card">
       ${thumb(photo, 'thumb')}
       <div class="card-body">
-        <div class="badges"><span class="now-badge"></span>${tagHtml}</div>
+        <div class="badges"><span class="now-badge"></span>${tagHtml}${bookHtml}</div>
         <p class="text">${esc(item.text)}</p>
         ${note}
         ${item.place ? placeButtons(item.place) : ''}

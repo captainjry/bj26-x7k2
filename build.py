@@ -147,6 +147,8 @@ def build(xlsx_path):
                 note = ' '.join(CJK.sub('', note).split())
             if note:
                 item['note'] = note
+            if cell.comment and clean_note(cell.comment).startswith('BOOKED'):
+                item['booked'] = True
 
             items.append(item)
         day = {'date': date, 'label': label, 'items': items}

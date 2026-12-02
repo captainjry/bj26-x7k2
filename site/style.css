@@ -261,6 +261,9 @@ a { color: var(--ice); }
   display: inline-flex; align-items: center; gap: 6px; padding: 2px 10px 2px 8px; border-radius: 2px;
   font-size: 0.875rem; font-weight: 600; background: var(--tag); color: #14202c; /* sheet fills are pastel: dark text */
 }
+.book { font: 500 0.75rem/1.6 var(--mono); letter-spacing: 0.1em; text-transform: uppercase; padding: 0 8px; border-radius: 2px; border: 1.5px solid currentColor; }
+.book.booked { color: #8fe0b0; }
+.book.to-book { color: var(--glow); }
 .tag i { width: 8px; height: 8px; border-radius: 50%; background: color-mix(in srgb, var(--tag) 40%, #14202c); }
 /* Her cell text, Thai/English mix: condensed caps for Latin, Noto Sans Thai picks up the Thai. */
 .text { white-space: pre-line; overflow-wrap: anywhere; font: 700 1.5rem/1.15 var(--display); text-transform: uppercase; letter-spacing: 0.01em; }

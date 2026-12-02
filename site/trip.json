@@ -523,7 +523,8 @@
           "text": "Tian an men",
           "tag": "book",
           "place": "tiananmen-square",
-          "note": "BOOKED (WeChat): Tiananmen Square, Mon 7 Dec, slot 14:49-20:30, checkpoint 03 (square east side, north road). Bring both original passports. Taxi to Nanchizi St first and take the Peking Chamber paper queue number (~15:00), then cross under Chang'an Ave to checkpoint 03. Security ~20-40 min. Flag lowering ~16:50 at the north end. Forbidden City is closed Mondays."
+          "note": "BOOKED (WeChat): Tiananmen Square, Mon 7 Dec, slot 14:49-20:30, checkpoint 03 (square east side, north road). Bring both original passports. Taxi to Nanchizi St first and take the Peking Chamber paper queue number (~15:00), then cross under Chang'an Ave to checkpoint 03. Security ~20-40 min. Flag lowering ~16:50 at the north end. Forbidden City is closed Mondays.",
+          "booked": true
         },
         {
           "time": "16:00",
@@ -562,7 +563,8 @@
           "text": "Universal Beijing",
           "tag": "book",
           "place": "universal-beijing",
-          "note": "BOOKED on Trip.com. Check the voucher: entry by passport or by QR code; bring both original passports either way. Weekday park hours listed 10:00-20:00; check the official app on the day."
+          "note": "BOOKED on Trip.com. Check the voucher: entry by passport or by QR code; bring both original passports either way. Weekday park hours listed 10:00-20:00; check the official app on the day.",
+          "booked": true
         },
         {
           "time": "21:00",
@@ -594,7 +596,8 @@
           "text": "Train -> Chongli\n(07:29 Beijing North)",
           "tag": "travel",
           "place": "beijing-north-station",
-          "note": "BOOKED: G7831, Beijing North 07:29 -> Taizicheng 08:52, 2nd class. Leave hotel 06:15: Amap weekday taxi ~39 min (2nd Ring). Be at the station 30-45 min early: foreigners use the staffed passport gate; the passport is the ticket. Leave big luggage at the hotel. NOT Chongli station: get off at Taizicheng."
+          "note": "BOOKED: G7831, Beijing North 07:29 -> Taizicheng 08:52, 2nd class. Leave hotel 06:15: Amap weekday taxi ~39 min (2nd Ring). Be at the station 30-45 min early: foreigners use the staffed passport gate; the passport is the ticket. Leave big luggage at the hotel. NOT Chongli station: get off at Taizicheng.",
+          "booked": true
         },
         {
           "time": "09:00",
@@ -662,7 +665,8 @@
           "text": "Train -> Beijing\n(21:11) -> hotel",
           "tag": "travel",
           "place": "crystal-orange",
-          "note": "BOOKED: G7838, Taizicheng 21:11 -> Beijing North 22:27, 2nd class. Return gear and take the shuttle to Taizicheng by ~20:30. From Beijing North, taxi to Sanlitun ~20 min at night."
+          "note": "BOOKED: G7838, Taizicheng 21:11 -> Beijing North 22:27, 2nd class. Return gear and take the shuttle to Taizicheng by ~20:30. From Beijing North, taxi to Sanlitun ~20 min at night.",
+          "booked": true
         },
         {
           "time": "22:00",

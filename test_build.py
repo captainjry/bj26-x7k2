@@ -24,6 +24,10 @@ for day in trip['days']:
         assert item.get('place', 'crystal-orange') in trip['places'], item
         assert not CJK.search(item.get('note', '')), item
 
+booked = [(d['date'], i['time']) for d in trip['days'] for i in d['items'] if i.get('booked')]
+assert len(booked) == 4, booked
+assert all(i.get('booked') is True for d in trip['days'] for i in d['items'] if 'booked' in i)
+
 for place_id, place in trip['places'].items():
     assert place['name'] and place['name_zh'] and place['address_zh'], place_id
     assert place['city_zh'] in ('北京', '张家口'), place_id
