@@ -83,21 +83,21 @@
         "source": "https://commons.wikimedia.org/wiki/File:Beijing_Capital_International_Airport_Terminal_3_Departure_hall_20090818.jpg"
       }
     },
-    "qinghe-station": {
-      "name": "Qinghe Railway Station",
-      "name_zh": "清河站",
-      "address_zh": "北京市海淀区清河站",
-      "address_en": "Qinghe Station, Haidian, Beijing",
+    "beijing-north-station": {
+      "name": "Beijing North Railway Station (high-speed entrance)",
+      "name_zh": "北京北站（高铁进站口）",
+      "address_zh": "北京市西城区西直门北大街北滨河路1号",
+      "address_en": "High-speed rail entrance, 1 Beibinhe Rd, Xizhimen North St, Xicheng, Beijing",
       "city_zh": "北京",
       "photo": {
-        "file": "img/qinghe-station.webp",
+        "file": "img/beijing-north-station.webp",
         "w": 1200,
         "h": 800,
-        "title": "File:Qinghe Railway Station (20220717175655).jpg",
+        "title": "File:Beijing North Railway Station (20200917132000).jpg",
         "author": "N509FZ",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Qinghe_Railway_Station_(20220717175655).jpg"
+        "source": "https://commons.wikimedia.org/wiki/File:Beijing_North_Railway_Station_(20200917132000).jpg"
       }
     },
     "lama-temple": {
@@ -591,17 +591,17 @@
       "items": [
         {
           "time": "07:00",
-          "text": "Train -> Chongli\n(~08:30 Qinghe)",
+          "text": "Train -> Chongli\n(07:29 Beijing North)",
           "tag": "travel",
-          "place": "qinghe-station",
-          "note": "06:45 check out and leave (check Amap traffic first: Wednesday rush-hour taxi to Qinghe is 50-70 min). Be at the station 30-45 min early: foreigners use the manual passport gate. Leave big luggage at hotel. Train ~1 hr. Book on 12306 / Trip.com."
+          "place": "beijing-north-station",
+          "note": "BOOKED: G7831, Beijing North 07:29 -> Taizicheng 08:52, 2nd class. Leave hotel 06:15: Amap weekday taxi ~39 min (2nd Ring). Be at the station 30-45 min early: foreigners use the staffed passport gate; the passport is the ticket. Leave big luggage at the hotel. NOT Chongli station: get off at Taizicheng."
         },
         {
-          "time": "10:00",
+          "time": "09:00",
           "text": "Arrive resort\n+ rent gear",
           "tag": "travel",
           "place": "thaiwoo-nanshanli",
-          "note": "Train arrives ~09:30, resort ~10:30. Resort shuttle from the station. Check in, rental fitting."
+          "note": "Train arrives Taizicheng 08:52. Shuttle bus to Thaiwoo (1.4 km). Check in or leave bags, rental fitting."
         },
         {
           "time": "11:00",
@@ -655,17 +655,17 @@
           "time": "11:00",
           "text": "Ski Day",
           "tag": "book",
-          "note": "Return gear and change ~1.5 hr before the train (shuttle to the station)."
-        },
-        {
-          "time": "18:00",
-          "text": "Train -> Beijing\n(latest train) -> hotel",
-          "tag": "travel",
-          "place": "crystal-orange",
-          "note": "Book the day's latest Taizicheng -> Qinghe train for the most ski time. Arrive Qinghe ~1 hr 15 later, taxi to Sanlitun hotel ~40 min, check back in. ShuiGuo is 24h, so a late train still works."
+          "note": "Day lifts usually close ~16:00-16:30; night skiing is not expected in early December (check on the day). Return gear after skiing. Free evening in Thaiwoo village until the shuttle to Taizicheng ~20:30, e.g. dinner or the Yichi couples hot spring at Xueluju (swimsuit, mixed)."
         },
         {
           "time": "21:00",
+          "text": "Train -> Beijing\n(21:11) -> hotel",
+          "tag": "travel",
+          "place": "crystal-orange",
+          "note": "BOOKED: G7838, Taizicheng 21:11 -> Beijing North 22:27, 2nd class. Return gear and take the shuttle to Taizicheng by ~20:30. From Beijing North, taxi to Sanlitun ~20 min at night."
+        },
+        {
+          "time": "22:00",
           "text": "ShuiGuo (Spa, Sauna, Onsen)",
           "tag": "free",
           "place": "shuiguo-spa",

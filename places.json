@@ -28,14 +28,14 @@
     "match": ["-> Airport"],
     "photo": {"file": "img/pek.webp", "w": 1200, "h": 800, "title": "File:Beijing Capital International Airport Terminal 3 Departure hall 20090818.jpg", "author": "颐园新居", "license": "CC BY-SA 3.0", "license_url": "https://creativecommons.org/licenses/by-sa/3.0", "source": "https://commons.wikimedia.org/wiki/File:Beijing_Capital_International_Airport_Terminal_3_Departure_hall_20090818.jpg"}
   },
-  "qinghe-station": {
-    "name": "Qinghe Railway Station",
-    "name_zh": "清河站",
-    "address_zh": "北京市海淀区清河站",
-    "address_en": "Qinghe Station, Haidian, Beijing",
+  "beijing-north-station": {
+    "name": "Beijing North Railway Station (high-speed entrance)",
+    "name_zh": "北京北站（高铁进站口）",
+    "address_zh": "北京市西城区西直门北大街北滨河路1号",
+    "address_en": "High-speed rail entrance, 1 Beibinhe Rd, Xizhimen North St, Xicheng, Beijing",
     "city_zh": "北京",
     "match": ["Train -> Chongli"],
-    "photo": {"file": "img/qinghe-station.webp", "w": 1200, "h": 800, "title": "File:Qinghe Railway Station (20220717175655).jpg", "author": "N509FZ", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Qinghe_Railway_Station_(20220717175655).jpg"}
+    "photo": {"file": "img/beijing-north-station.webp", "w": 1200, "h": 800, "title": "File:Beijing North Railway Station (20200917132000).jpg", "author": "N509FZ", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0", "source": "https://commons.wikimedia.org/wiki/File:Beijing_North_Railway_Station_(20200917132000).jpg"}
   },
   "lama-temple": {
     "name": "Lama Temple",

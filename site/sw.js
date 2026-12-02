@@ -1,5 +1,5 @@
 // Bump APP_VERSION on every deploy → new shell cache → page shows "Update available".
-const APP_VERSION = '12';
+const APP_VERSION = '13';
 // Every photo trip.json references (build.py output); offline means all of them, not just the ones viewed.
 const IMAGES = [
   'img/16mm-cafe.webp', 'img/carbo.webp', 'img/cover-2026-12-07-sq.webp',
@@ -12,7 +12,7 @@ const IMAGES = [
   'img/forbidden-city.webp', 'img/grandmas-home.webp', 'img/hu-teahouse-hotpot.webp',
   'img/jindingxuan.webp', 'img/lama-temple.webp', 'img/long-time-ago.webp',
   'img/mutianyu.webp', 'img/pek.webp', 'img/peking-chamber.webp',
-  'img/qianmen-street.webp', 'img/qinghe-station.webp', 'img/sanlitun-taikoo-li.webp',
+  'img/qianmen-street.webp', 'img/beijing-north-station.webp', 'img/sanlitun-taikoo-li.webp',
   'img/shuiguo-spa.webp', 'img/summer-palace.webp', 'img/temple-of-heaven.webp',
   'img/thaiwoo-nanshanli.webp', 'img/tiananmen-square.webp', 'img/universal-beijing.webp',
   'img/voyage-coffee.webp', 'img/wangfujing.webp',
