@@ -38,7 +38,9 @@ const ipad = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.
 const samsung = 'Mozilla/5.0 (Linux; Android 16; SM-S926B) AppleWebKit/537.36 SamsungBrowser/29.0 Chrome/136 Mobile Safari/537.36';
 assert.equal(mapUrl(iphone, place), 'https://maps.apple.com/?q=%E9%9B%8D%E5%92%8C%E5%AE%AB');
 assert.equal(mapUrl(ipad, place), 'https://maps.apple.com/?q=%E9%9B%8D%E5%92%8C%E5%AE%AB');
-assert.equal(mapUrl(samsung, place), 'https://uri.amap.com/search?keyword=%E9%9B%8D%E5%92%8C%E5%AE%AB&city=%E5%8C%97%E4%BA%AC&src=bj26');
+assert.equal(mapUrl(samsung, place), 'intent://poi?sourceApplication=bj26&keywords=%E9%9B%8D%E5%92%8C%E5%AE%AB&dev=0#Intent;scheme=androidamap;package=com.autonavi.minimap;S.browser_fallback_url=https%3A%2F%2Furi.amap.com%2Fsearch%3Fkeyword%3D%25E9%259B%258D%25E5%2592%258C%25E5%25AE%25AB%26city%3D%25E5%258C%2597%25E4%25BA%25AC%26src%3Dbj26;end');
+const pc = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/142 Safari/537.36';
+assert.equal(mapUrl(pc, place), 'https://uri.amap.com/search?keyword=%E9%9B%8D%E5%92%8C%E5%AE%AB&city=%E5%8C%97%E4%BA%AC&src=bj26');
 
 // Next stop: the Next item's place; null when it has none or the day is over.
 const stops = [{ time: '09:00', place: 'a' }, { time: '11:00', text: 'Ski Day' }, { time: '13:00', place: 'b' }];

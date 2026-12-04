@@ -73,7 +73,10 @@ export function mapUrl(ua, place) {
   const keyword = encodeURIComponent(place.name_zh);
   if (isApple(ua)) return `https://maps.apple.com/?q=${keyword}`;
   const city = encodeURIComponent(place.city_zh || '');
-  return `https://uri.amap.com/search?keyword=${keyword}&city=${city}&src=bj26`;
+  const web = `https://uri.amap.com/search?keyword=${keyword}&city=${city}&src=bj26`;
+  // Amap's mobile web page has no working open-app button, so Android goes straight to the app; web only if Amap is missing.
+  if (/Android/.test(ua)) return `intent://poi?sourceApplication=bj26&keywords=${keyword}&dev=0#Intent;scheme=androidamap;package=com.autonavi.minimap;S.browser_fallback_url=${encodeURIComponent(web)};end`;
+  return web;
 }
 
 // Driver-card place of the Next item, or null when there is none or it has no place.
