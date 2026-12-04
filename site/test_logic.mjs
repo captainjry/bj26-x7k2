@@ -32,15 +32,15 @@ assert.equal(hotelTonight(hotels, '2026-12-09').place, 'thaiwoo');
 assert.equal(hotelTonight(hotels, '2026-12-14').place, 'crystal-orange');
 assert.equal(hotelTonight(hotels, '2026-12-20'), null);
 
-const place = { name_zh: '雍和宫', city_zh: '北京' };
+const place = { name_zh: '雍和宫', city_zh: '北京', amap: { lat: 39.947, lon: 116.417 } };
 const iphone = 'Mozilla/5.0 (iPhone; CPU iPhone OS 26_0 like Mac OS X) AppleWebKit/605.1.15';
 const ipad = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Version/26.0 Safari/605.1.15';
 const samsung = 'Mozilla/5.0 (Linux; Android 16; SM-S926B) AppleWebKit/537.36 SamsungBrowser/29.0 Chrome/136 Mobile Safari/537.36';
 assert.equal(mapUrl(iphone, place), 'https://maps.apple.com/?q=%E9%9B%8D%E5%92%8C%E5%AE%AB');
 assert.equal(mapUrl(ipad, place), 'https://maps.apple.com/?q=%E9%9B%8D%E5%92%8C%E5%AE%AB');
-assert.equal(mapUrl(samsung, place), 'intent://poi?sourceApplication=bj26&keywords=%E5%8C%97%E4%BA%AC%20%E9%9B%8D%E5%92%8C%E5%AE%AB&lat=39.9087&lon=116.3975&dev=0#Intent;scheme=androidamap;package=com.autonavi.minimap;S.browser_fallback_url=https%3A%2F%2Furi.amap.com%2Fsearch%3Fkeyword%3D%25E9%259B%258D%25E5%2592%258C%25E5%25AE%25AB%26city%3D%25E5%258C%2597%25E4%25BA%25AC%26src%3Dbj26;end');
+assert.equal(mapUrl(samsung, place), 'intent://viewMap?sourceApplication=bj26&poiname=%E9%9B%8D%E5%92%8C%E5%AE%AB&lat=39.947&lon=116.417&dev=0#Intent;scheme=androidamap;package=com.autonavi.minimap;S.browser_fallback_url=https%3A%2F%2Furi.amap.com%2Fmarker%3Fposition%3D116.417%2C39.947%26name%3D%25E9%259B%258D%25E5%2592%258C%25E5%25AE%25AB%26src%3Dbj26;end');
 const pc = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/142 Safari/537.36';
-assert.equal(mapUrl(pc, place), 'https://uri.amap.com/search?keyword=%E9%9B%8D%E5%92%8C%E5%AE%AB&city=%E5%8C%97%E4%BA%AC&src=bj26');
+assert.equal(mapUrl(pc, place), 'https://uri.amap.com/marker?position=116.417,39.947&name=%E9%9B%8D%E5%92%8C%E5%AE%AB&src=bj26');
 
 // Next stop: the Next item's place; null when it has none or the day is over.
 const stops = [{ time: '09:00', place: 'a' }, { time: '11:00', text: 'Ski Day' }, { time: '13:00', place: 'b' }];

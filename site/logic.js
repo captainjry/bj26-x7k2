@@ -69,18 +69,15 @@ export function isApple(ua) {
   return /iPhone|iPad|iPod|Macintosh/.test(ua); // iPadOS reports itself as Macintosh
 }
 
-// Amap searches around the phone's own location unless given a centre, so places came up "not found" outside Beijing.
-const SEARCH_CENTRE = { '北京': 'lat=39.9087&lon=116.3975', '张家口': 'lat=40.9350&lon=115.4100' };
-
+// Amap's search runs near the phone and mixes up same-name branches, so non-Apple devices get a pin at saved coordinates.
+// place.amap holds Amap's own GCJ-02 coordinates (dev=0), copied from amap.com, not GPS/WGS-84.
 export function mapUrl(ua, place) {
   const keyword = encodeURIComponent(place.name_zh);
   if (isApple(ua)) return `https://maps.apple.com/?q=${keyword}`;
-  const city = encodeURIComponent(place.city_zh || '');
-  const web = `https://uri.amap.com/search?keyword=${keyword}&city=${city}&src=bj26`;
-  // Amap's mobile web page has no working open-app button, so Android goes straight to the app; web only if Amap is missing.
-  // The app also ignores the centre for some searches; a leading city name makes it search that city.
-  const appKeyword = encodeURIComponent(`${place.city_zh || ''} ${place.name_zh}`.trim());
-  if (/Android/.test(ua)) return `intent://poi?sourceApplication=bj26&keywords=${appKeyword}&${SEARCH_CENTRE[place.city_zh] || ''}&dev=0#Intent;scheme=androidamap;package=com.autonavi.minimap;S.browser_fallback_url=${encodeURIComponent(web)};end`;
+  const { lat, lon } = place.amap;
+  const web = `https://uri.amap.com/marker?position=${lon},${lat}&name=${keyword}&src=bj26`;
+  // Amap's mobile web page has no working open-app button, so Android opens the app; web only if Amap is missing.
+  if (/Android/.test(ua)) return `intent://viewMap?sourceApplication=bj26&poiname=${keyword}&lat=${lat}&lon=${lon}&dev=0#Intent;scheme=androidamap;package=com.autonavi.minimap;S.browser_fallback_url=${encodeURIComponent(web)};end`;
   return web;
 }
 

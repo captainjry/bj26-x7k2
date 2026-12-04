@@ -41,6 +41,7 @@ for hotel in trip['hotels']:
 # Every referenced image ships in site/ and carries the credit CC BY / BY-SA require.
 photos = [p['photo'] for p in trip['places'].values() if 'photo' in p] + [d['cover'] for d in trip['days']]
 assert len(photos) == len(trip['places']) + len(trip['days']), 'a place or day has no photo'
+assert all('amap' in p for p in trip['places'].values()), 'a place has no amap coordinates (the Map button needs them)'
 for photo in photos:
     for key in ('file', 'thumb'):
         if key in photo:
