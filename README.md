@@ -23,7 +23,7 @@ Live at `https://captainjry.github.io/bj26-x7k2/` (public repo `captainjry/bj26-
 ## Decisions (2026-11-11)
 
 - Source = tab `A - as planned`. Her Google Sheet is the master; bookings and expenses stay in the sheet, not on the site.
-- Phones: her iPhone 18 Pro (map button → Apple Maps), his Samsung S24+ (map button → Amap 高德, Google is blocked in China).
+- Phones: her iPhone 18 Pro and his Samsung S24+. The map button opens the Amap app (高德) on both, with a pin at `places.<id>.amap` (Amap's GCJ-02 coordinates, copied from amap.com). Google is blocked in China; Apple Maps links take WGS-84, so they are not used. iPhone without Amap: the tap does nothing (no fallback for a custom scheme). Android without Amap: falls back to the Amap web marker.
 - UI labels English. Her cell text shown as she wrote it (Thai/English mix). Chinese appears ONLY on the "Show to driver" card (large name + address for taxi drivers). The users cannot read Chinese.
 - Before 7 Dec the Today screen shows "Trip starts in N days" + Day 1. During the trip it auto-picks the day by Beijing date (Asia/Shanghai).
 - Public link, `<meta name="robots" content="noindex">`, no booking refs, no passport data, no Trip.com email.
@@ -40,6 +40,7 @@ Live at `https://captainjry.github.io/bj26-x7k2/` (public repo `captainjry/bj26-
 ## Features (2026-11-21, v5)
 
 - **Phrases tab**: show-to-staff cards from `content/phrases.json`. Tap shows big Chinese full screen (same black-on-white card as the driver), with English + Thai under it. `{size}` phrases take a size typed on the card (kept per phone). Phrases with `"check": "review"` are hidden.
+- **Answers** group (first in Phrases): cards staff can point at, e.g. 有 ✓ / 没有 ✗, so we can read the reply without reading Chinese. **Emergency** group (last): 110 / 120 / 119, nearest hospital, Thai Embassy (010-8531-8700, from thaiembbeij.org), and "I am lost, call my hotel", whose `{hotel}` is filled with tonight's hotel name and phone (`fillPhrase` in `site/logic.js`).
 - **Copy Chinese** on every driver card: copies `name_zh` + newline + `address_zh` for pasting into DiDi / Amap / WeChat. The button shows "Copied"; tapping it does not close the card.
 - **Next stop** (Today, during the trip): a card above the hotel with "Take me there" + Map for the Next item's place; hidden when that item has no place. Now and Next notes open by themselves once.
 - **Bring & watch** (Today, during the trip), rules in `watchList` in `site/logic.js`: *Passports* when a note mentions passport or an item mentions a train or flight; a *Monday* warning (Forbidden City closed, Temple of Heaven halls closed); *Last entry HH:MM · place* from "last entry HH:MM" in a note; *Sunset* from `content/sunset.json`, Chongli's table on days whose label names Chongli. To make a stop show Passports, write "passport" in its sheet note.

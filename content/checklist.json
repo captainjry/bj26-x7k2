@@ -3,7 +3,7 @@
     { "id": "alipay", "text": "Alipay: install, verify passport, link a foreign card", "who": "both" },
     { "id": "wechat", "text": "WeChat: install, sign in, add WeChat Pay with a foreign card if it accepts one", "who": "both" },
     { "id": "didi", "text": "DiDi: install it, or find DiDi inside Alipay, and add payment", "who": "both" },
-    { "id": "amap", "text": "Amap (高德地图): install and try one search", "who": "him" },
+    { "id": "amap", "text": "Amap (高德地图): install and try one search. The Map buttons open it on both phones", "who": "both" },
     { "id": "translate-iphone", "text": "Apple Translate: download Thai and Chinese (Mandarin) for offline", "who": "her" },
     { "id": "translate-samsung", "text": "Google Translate: download Chinese and Thai offline packs", "who": "him" },
     { "id": "esim", "text": "eSIM or roaming that routes outside China: install and test before flying", "who": "both" },

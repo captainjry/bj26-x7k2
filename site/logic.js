@@ -64,21 +64,30 @@ export function hotelTonight(hotels, ymd) {
   return null;
 }
 
-// Google is blocked in China: Apple Maps on iPhone/iPad, Amap everywhere else.
+// Google is blocked in China, so every device opens Amap.
 export function isApple(ua) {
   return /iPhone|iPad|iPod|Macintosh/.test(ua); // iPadOS reports itself as Macintosh
 }
 
-// Amap's search runs near the phone and mixes up same-name branches, so non-Apple devices get a pin at saved coordinates.
+// Amap's search runs near the phone and mixes up same-name branches, so every device gets a pin at saved coordinates.
 // place.amap holds Amap's own GCJ-02 coordinates (dev=0), copied from amap.com, not GPS/WGS-84.
+// Apple Maps is not used: its links take WGS-84, so these coordinates would land a few hundred metres off.
 export function mapUrl(ua, place) {
   const keyword = encodeURIComponent(place.name_zh);
-  if (isApple(ua)) return `https://maps.apple.com/?q=${keyword}`;
   const { lat, lon } = place.amap;
+  // iOS has no fallback for a custom scheme: without the Amap app installed the tap does nothing.
+  if (isApple(ua)) return `iosamap://viewMap?sourceApplication=bj26&poiname=${keyword}&lat=${lat}&lon=${lon}&dev=0`;
   const web = `https://uri.amap.com/marker?position=${lon},${lat}&name=${keyword}&src=bj26`;
   // Amap's mobile web page has no working open-app button, so Android opens the app; web only if Amap is missing.
   if (/Android/.test(ua)) return `intent://viewMap?sourceApplication=bj26&poiname=${keyword}&lat=${lat}&lon=${lon}&dev=0#Intent;scheme=androidamap;package=com.autonavi.minimap;S.browser_fallback_url=${encodeURIComponent(web)};end`;
   return web;
+}
+
+// Phrase placeholders: {size} typed on the card, {hotel} = tonight's hotel (the first one before the trip) as Chinese name + phone.
+export function fillPhrase(text, size, hotels, places, ymd) {
+  const hotel = hotelTonight(hotels, ymd) || hotels[0];
+  const place = places[hotel.place];
+  return text.replace('{size}', size).replace('{hotel}', `${place.name_zh} ${place.phone}`);
 }
 
 // Driver-card place of the Next item, or null when there is none or it has no place.

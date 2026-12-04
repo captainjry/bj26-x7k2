@@ -1,6 +1,6 @@
 // Run: node site/test_logic.mjs
 import assert from 'node:assert/strict';
-import { localNow, todayState, parseTime, nowAndNext, hotelTonight, mapUrl, nextStopPlace, checklistVisible, watchList, bookingBadge } from './logic.js';
+import { localNow, todayState, parseTime, nowAndNext, hotelTonight, mapUrl, nextStopPlace, checklistVisible, watchList, bookingBadge, fillPhrase } from './logic.js';
 
 const days = ['07', '08', '09', '10', '11', '12', '13', '14'].map((d) => ({ date: `2026-12-${d}` }));
 
@@ -36,8 +36,8 @@ const place = { name_zh: '雍和宫', city_zh: '北京', amap: { lat: 39.947, lo
 const iphone = 'Mozilla/5.0 (iPhone; CPU iPhone OS 26_0 like Mac OS X) AppleWebKit/605.1.15';
 const ipad = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 Version/26.0 Safari/605.1.15';
 const samsung = 'Mozilla/5.0 (Linux; Android 16; SM-S926B) AppleWebKit/537.36 SamsungBrowser/29.0 Chrome/136 Mobile Safari/537.36';
-assert.equal(mapUrl(iphone, place), 'https://maps.apple.com/?q=%E9%9B%8D%E5%92%8C%E5%AE%AB');
-assert.equal(mapUrl(ipad, place), 'https://maps.apple.com/?q=%E9%9B%8D%E5%92%8C%E5%AE%AB');
+assert.equal(mapUrl(iphone, place), 'iosamap://viewMap?sourceApplication=bj26&poiname=%E9%9B%8D%E5%92%8C%E5%AE%AB&lat=39.947&lon=116.417&dev=0');
+assert.equal(mapUrl(ipad, place), 'iosamap://viewMap?sourceApplication=bj26&poiname=%E9%9B%8D%E5%92%8C%E5%AE%AB&lat=39.947&lon=116.417&dev=0');
 assert.equal(mapUrl(samsung, place), 'intent://viewMap?sourceApplication=bj26&poiname=%E9%9B%8D%E5%92%8C%E5%AE%AB&lat=39.947&lon=116.417&dev=0#Intent;scheme=androidamap;package=com.autonavi.minimap;S.browser_fallback_url=https%3A%2F%2Furi.amap.com%2Fmarker%3Fposition%3D116.417%2C39.947%26name%3D%25E9%259B%258D%25E5%2592%258C%25E5%25AE%25AB%26src%3Dbj26;end');
 const pc = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/142 Safari/537.36';
 assert.equal(mapUrl(pc, place), 'https://uri.amap.com/marker?position=116.417,39.947&name=%E9%9B%8D%E5%92%8C%E5%AE%AB&src=bj26');
@@ -73,5 +73,12 @@ assert.equal(bookingBadge({ tag: 'food', booked: true }), 'booked');
 assert.equal(bookingBadge({ tag: 'book' }), 'to-book');
 assert.equal(bookingBadge({ tag: 'food' }), null);
 assert.equal(bookingBadge({}), null);
+
+// Lost card: tonight's hotel, the first hotel before the trip.
+const hp = { a: { name_zh: '甲酒店', phone: '+86-1' }, b: { name_zh: '乙酒店', phone: '+86-2' } };
+const hh = [{ place: 'a', from: '2026-12-07', to: '2026-12-09' }, { place: 'b', from: '2026-12-09', to: '2026-12-11' }];
+assert.equal(fillPhrase('call {hotel}', '', hh, hp, '2026-12-10'), 'call 乙酒店 +86-2');
+assert.equal(fillPhrase('call {hotel}', '', hh, hp, '2026-12-01'), 'call 甲酒店 +86-1');
+assert.equal(fillPhrase('size {size}', '42', hh, hp, '2026-12-01'), 'size 42');
 
 console.log('test_logic: all passed');

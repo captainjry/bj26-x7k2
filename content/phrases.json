@@ -1,6 +1,18 @@
 {
   "groups": [
     {
+      "id": "answers",
+      "label": "Answers: let them point",
+      "phrases": [
+        {"id": "point-have", "en": "Please point: have / don't have", "th": "ให้เขาชี้: มี ✓ / ไม่มี ✗", "zh": "请指一下：有 ✓　　没有 ✗", "back_en": "Please point: have ✓ / don't have ✗", "check": "ok"},
+        {"id": "point-yes", "en": "Please point: yes / no", "th": "ให้เขาชี้: ใช่ ✓ / ไม่ใช่ ✗", "zh": "请指一下：是 ✓　　不是 ✗", "back_en": "Please point: yes ✓ / no ✗", "check": "ok"},
+        {"id": "point-way", "en": "Which way? Please point", "th": "ไปทางไหน ช่วยชี้ให้หน่อย", "zh": "请问往哪个方向走？请指一下", "back_en": "Which direction should we go? Please point", "check": "ok"},
+        {"id": "show-number", "en": "Please show the number with your fingers, or write it", "th": "ช่วยชูนิ้วบอกตัวเลข หรือเขียนให้ดู", "zh": "请用手指比一下数字，或者写下来", "back_en": "Please show the number with your fingers, or write it down", "check": "ok"},
+        {"id": "wait-minutes", "en": "How many minutes do we wait? Please write the number", "th": "ต้องรอกี่นาที ช่วยเขียนตัวเลขให้ดู", "zh": "要等几分钟？请写一下数字", "back_en": "How many minutes is the wait? Please write the number", "check": "ok"},
+        {"id": "type-answer", "en": "Please type your answer into my translate app", "th": "ช่วยพิมพ์คำตอบในแอปแปลภาษาในมือถือของเรา", "zh": "请在我手机的翻译软件里打字回答，谢谢", "back_en": "Please type your answer in my phone's translation app, thank you", "check": "ok"}
+      ]
+    },
+    {
       "id": "food",
       "label": "Food",
       "phrases": [
@@ -51,6 +63,18 @@
         {"id": "photo", "en": "Can you take a photo of us?", "th": "ช่วยถ่ายรูปให้เราหน่อยได้ไหม", "zh": "可以帮我们拍张照吗？", "back_en": "Could you take a photo for us?", "check": "ok"},
         {"id": "call-taxi", "en": "Can you call a taxi for us?", "th": "ช่วยเรียกแท็กซี่ให้หน่อยได้ไหม", "zh": "可以帮我们叫一辆出租车吗？", "back_en": "Could you call a taxi for us?", "check": "ok"},
         {"id": "pharmacy", "en": "Is there a pharmacy nearby?", "th": "แถวนี้มีร้านขายยาไหม", "zh": "请问附近有药店吗？", "back_en": "Excuse me, is there a pharmacy nearby?", "check": "ok"}
+      ]
+    },
+    {
+      "id": "emergency",
+      "label": "Emergency",
+      "phrases": [
+        {"id": "lost-hotel", "en": "I am lost. Please call my hotel (tonight's hotel and phone on the card)", "th": "ฉันหลงทาง ช่วยโทรหาโรงแรมที่พักให้หน่อย", "zh": "我迷路了，请帮我打电话给我住的酒店：{hotel}", "back_en": "I'm lost, please help me call the hotel I'm staying at: {hotel}", "check": "ok"},
+        {"id": "call-police", "en": "Please call the police: 110", "th": "ช่วยโทรแจ้งตำรวจ 110 ให้หน่อย", "zh": "请帮我报警，打110", "back_en": "Please help me call the police, dial 110", "check": "ok"},
+        {"id": "call-ambulance", "en": "Please call an ambulance: 120", "th": "ช่วยเรียกรถพยาบาล 120 ให้หน่อย", "zh": "请帮我叫救护车，打120", "back_en": "Please help me call an ambulance, dial 120", "check": "ok"},
+        {"id": "hospital", "en": "Please take us to the nearest hospital", "th": "ช่วยพาไปโรงพยาบาลที่ใกล้ที่สุด", "zh": "请带我们去最近的医院", "back_en": "Please take us to the nearest hospital", "check": "ok"},
+        {"id": "fire", "en": "Fire! Please call 119", "th": "ไฟไหม้ ช่วยโทร 119", "zh": "着火了！请打119", "back_en": "There's a fire! Please call 119", "check": "ok"},
+        {"id": "thai-embassy", "en": "Please call the Thai Embassy: 010-8531-8700 (Thai consular line 010-8531-8767, Mon-Fri)", "th": "ช่วยโทรหาสถานทูตไทย 010-8531-8700 (กงสุล ภาษาไทย 010-8531-8767 จ.-ศ.)", "zh": "请帮我打电话给泰国大使馆：010-8531-8700", "back_en": "Please help me call the Thai Embassy: 010-8531-8700", "check": "ok"}
       ]
     }
   ]

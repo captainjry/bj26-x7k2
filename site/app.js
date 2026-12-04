@@ -1,4 +1,4 @@
-import { localNow, todayState, nowAndNext, hotelTonight, mapUrl, nextStopPlace, checklistVisible, watchList, bookingBadge } from './logic.js';
+import { localNow, todayState, nowAndNext, hotelTonight, mapUrl, nextStopPlace, checklistVisible, watchList, bookingBadge, fillPhrase } from './logic.js';
 
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
@@ -368,7 +368,7 @@ function openPhrase(id) {
   const p = C.phrases?.groups.flatMap((g) => g.phrases).find((x) => x.id === id);
   if (!p) return;
   const size = readSize() || '…';
-  const fill = (s) => s.replace('{size}', size);
+  const fill = (s) => fillPhrase(s, size, T.hotels, T.places, localNow(new Date(), T.trip.tz).ymd);
   const el = $('#driver');
   el.innerHTML = `<div class="d-inner">
     <p class="d-name d-phrase" lang="zh-Hans">${esc(fill(p.zh))}</p>
